@@ -1,4 +1,4 @@
-# First Hearth
+# Outwinter
 
 A pixel-art survival and settlement game. A small tribe of dots has to survive: water, food, warmth and the first winter. Good and timely decisions decide what becomes of them.
 
