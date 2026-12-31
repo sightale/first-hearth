@@ -5,7 +5,7 @@
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
-  "background_color": "#1c2a22",
+  "background_color": "#f4f7fa",
   "theme_color": "#1c2a22",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
